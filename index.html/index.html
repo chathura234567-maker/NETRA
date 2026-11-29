@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NETRA Robot Monitoring System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="brand">
+            <div class="brad-logo">N</div>
+            <div>NETRA</div>
+            <p>ROBOT MISSION CONTROL</p>
+        </div>
+        <nav>
+        <a href="Dashboard">Dashboard</a>
+        <a href="fleet">fleet</a>
+        <a href="Elementry">elementry</a>
+        <a href="Alerts">Alerts</a>
+        </nav>
+        <div class="header-right">
+        <span>System online</span>
+        <strong id="clock">--:--:--</strong>
+        </div>
+        <button id="Dispatch-open" type="button">Dispatch-open</button>
+    </header>
+        <main>
+        <section class="kpi-grid">
+  <article class="kpi-card">
+    <span>ROVERS ONLINE</span>
+    <h2 id="online-count">6 / 6</h2>
+    <p>Active rover units</p>
+  </article>
+  <article class="kpi-card">
+  <span>AVERAGE BATTERY</span>
+  <h2 id="battery-average">13%</h2>
+  <p>Fleet battery level</p>
+</article>
+<article class="kpi-card">
+  <span>OPEN ALERTS</span>
+  <h2 id="open-alerts">8</h2>
+  <p>Requires attention</p>
+</article>
+<article class="kpi-card">
+  <span>DISTANCE TODAY</span>
+  <h2 id="distance-today">15.1km</h2>
+  <p>Total simulated distance</p>
+</article>
+</section>
+</main>
+</body>
+</html>
